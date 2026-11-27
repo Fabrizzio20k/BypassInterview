@@ -1,0 +1,17 @@
+[project]
+name = "bypassinterview"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "anthropic>=2.14.0",
+    "av<19; sys_platform == 'win32'",  # shortcut: faster-whisper 1.2.1 requiere metadata_errors, quitar con una versión compatible.
+    "cryptography",
+    "faster-whisper>=1.2.1; sys_platform == 'win32'",
+    "jeepney>=0.9; sys_platform == 'linux'",
+    "keyring; sys_platform == 'darwin' or sys_platform == 'linux'",
+    "openai>=3.59.0",
+    "pyaudiowpatch>=0.2.12.9; sys_platform == 'win32'",
+    "pypdf>=7.1.1",
+    "pyside6>=6.12.0",
+    "python-xlib>=0.33; sys_platform == 'linux'",
+]
